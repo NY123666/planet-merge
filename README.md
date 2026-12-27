@@ -4,9 +4,7 @@
 
 ## 在线玩
 
-部署到 GitHub Pages 后：
-
-**https://<你的GitHub用户名>.github.io/<仓库名>/**
+**https://ny123666.github.io/planet-merge/**
 
 - 手机浏览器直接打开即可玩：按住画面左右拖动瞄准，松开手指投放星球
 - iPhone：Safari 打开 → 分享 → 「添加到主屏幕」，可像 App 一样全屏启动

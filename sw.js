@@ -2,15 +2,11 @@
  * 策略：联网时优先取最新版本（并更新缓存）；断网或网络很慢时使用缓存，保证点开即玩。
  * 发布新版本时把 CACHE 的版本号加一即可让旧缓存自动清理。
  */
-var CACHE = 'planet-merge-v1';
+var CACHE = 'planet-merge-v2';
 var CORE = [
   './',
   './index.html',
-  './manifest.webmanifest',
-  './icon-192.png',
-  './icon-512.png',
-  './icon-maskable-512.png',
-  './apple-touch-icon.png'
+  './manifest.webmanifest'
 ];
 
 self.addEventListener('install', function (event) {
